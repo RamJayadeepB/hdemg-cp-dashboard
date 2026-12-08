@@ -1,0 +1,48 @@
+{
+ "raw_files_unchanged": {
+  "n_files": 33,
+  "mismatches": [],
+  "pass": true
+ },
+ "feature_recomputation": [
+  {
+   "trial": "noCP_elbow05_ForceRamp_low_01",
+   "pass": true
+  },
+  {
+   "trial": "CP_elbow02_ForceRamp_high_01",
+   "pass": true
+  }
+ ],
+ "prediction_reproducibility": [
+  {
+   "dataset": "fused_low",
+   "model": "Logistic Regression",
+   "pred_identical": true,
+   "score_max_abs_diff": 1.1102230246251565e-16
+  },
+  {
+   "dataset": "torque_low",
+   "model": "Linear SVM",
+   "pred_identical": true,
+   "score_max_abs_diff": 2.220446049250313e-16
+  },
+  {
+   "dataset": "emg_low",
+   "model": "RBF SVM",
+   "pred_identical": true,
+   "score_max_abs_diff": 2.220446049250313e-16
+  },
+  {
+   "dataset": "fused_low",
+   "model": "Random Forest",
+   "pred_identical": true,
+   "score_max_abs_diff": 1.1102230246251565e-16
+  }
+ ],
+ "metrics_recomputed_from_predictions": {
+  "n": 30,
+  "all_pass": true
+ },
+ "n_output_files": 591
+}

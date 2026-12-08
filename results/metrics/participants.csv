@@ -1,0 +1,34 @@
+participant,gender,age,side_tested,dominant_side,height_cm,weight_kg,BMI,GMFCS,cp_involvement,cp_type,BBT_left,BBT_right,group,group_from_folder,_merge
+CP_elbow01,f,5.336986301369863,r,r,95.5,13.7,15.021518050492036,,Diplegia (legs mainly),spastic,13.0,14.0,CP,CP,both
+CP_elbow02,m,14.2,r,l,,40.6,,4.0,Quadriplegia (R side more affected),spastic,10.0,0.0,CP,CP,both
+CP_elbow03,f,11.016438356164384,r,r,131.0,26.2,15.267175572519083,4.0,Quadriplegia,spastic/diplegic ,0.0,2.0,CP,CP,both
+CP_elbow04,m,9.197260273972603,l,r,150.5,54.1,23.884946082272823,,Hemiplegia,spastic,3.0,11.0,CP,CP,both
+CP_elbow05,m,14.797260273972602,l,l,163.0,42.7,16.071361360984607,4.0,Quadriplegia,spastic,11.0,5.0,CP,CP,both
+CP_elbow06,f,13.904109589041095,r,r,146.5,65.5,30.518701440902053,2.0,Diplegia,spastic,13.0,9.0,CP,CP,both
+CP_elbow07,f,14.821917808219178,r,r,163.5,82.6,30.899007752807936,1.0,Quadriplegia,spastic/ataxic (more ataxia than spasticity),11.0,14.0,CP,CP,both
+CP_elbow08,m,8.805479452054794,l,l,122.0,20.4,13.705993012631012,4.0,Quadriplegia,spastic/diplegic (more diplegia),6.0,1.0,CP,CP,both
+CP_elbow09,m,11.542465753424658,r,l,136.0,32.1,17.355103806228374,3.0,Quadriplegia,spastic (more lower limb than upper limb affected),20.0,26.0,CP,CP,both
+CP_elbow10,f,10.04109589041096,l,r,134.0,40.0,22.27667631989307,4.0,Quadriplegia,spastic,0.0,6.0,CP,CP,both
+noCP_elbow01,m,7.495890410958904,l,l,125.5,26.8,17.01560292693767,,,,,,TD,TD,both
+noCP_elbow02,m,9.161643835616438,r,r,141.2,33.7,16.90287218419216,,,,,,TD,TD,both
+noCP_elbow03,m,6.980821917808219,r,r,132.5,26.1,14.866500533997865,,,,,,TD,TD,both
+noCP_elbow04,m,14.446575342465753,r,r,168.5,50.5,17.786543863202105,,,,,,TD,TD,both
+noCP_elbow05,m,7.49041095890411,r,r,126.5,26.5,16.560171225921355,,,,,,TD,TD,both
+noCP_elbow06,f,11.89041095890411,r,r,154.5,37.8,15.835611273447073,,,,,,TD,TD,both
+noCP_elbow07,f,7.619178082191781,r,r,126.0,25.2,15.873015873015873,,,,,,TD,TD,both
+noCP_elbow08,f,9.70958904109589,r,r,139.5,35.5,18.242314461530558,,,,,,TD,TD,both
+noCP_elbow09,m,7.082191780821918,r,r,123.0,26.7,17.648225262740432,,,,,,TD,TD,both
+noCP_elbow10,m,14.27945205479452,r,r,170.6,63.1,21.680600432375083,,,,,,TD,TD,both
+noCP_elbow11,f,10.038356164383561,r,r,135.0,28.2,15.473251028806583,,,,,,TD,TD,both
+noCP_elbow12,f,13.463013698630137,r,r,161.0,48.4,18.672119131206358,,,,,,TD,TD,both
+noCP_elbow13,m,6.739726027397261,r,r,122.7,22.7,15.077756722055835,,,,,,TD,TD,both
+noCP_elbow14,m,13.912328767123288,l,r,174.3,62.1,20.440749968153902,,,,,,TD,TD,both
+noCP_elbow15,f,11.312328767123288,l,r,154.4,39.6,16.61118419286424,,,,,,TD,TD,both
+noCP_elbow16,m,9.315068493150685,l,r,142.0,29.3,14.530847054155922,,,,,,TD,TD,both
+noCP_elbow17,f,8.386301369863014,l,r,133.5,29.3,16.440124002300497,,,,,,TD,TD,both
+noCP_elbow18,m,11.021917808219179,l,r,150.1,34.7,15.401679803959254,,,,,,TD,TD,both
+noCP_elbow19,f,9.663013698630136,l,r,125.0,24.5,15.68,,,,,,TD,TD,both
+noCP_elbow20,m,7.495890410958904,l,r,124.8,23.6,15.15244904667982,,,,,,TD,TD,both
+noCP_elbow21,f,5.30958904109589,r,r,110.5,18.2,14.905509715198296,,,,,,TD,TD,both
+noCP_elbow22,m,8.2,r,r,128.6,25.6,15.479539193467637,,,,,,TD,TD,both
+noCP_elbow23,f,15.068493150684931,r,r,160.0,82.3,32.1484375,,,,,,TD,TD,both
